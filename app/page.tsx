@@ -450,6 +450,29 @@ export default function Home() {
         >
           📖 32가지 유형 전체 보기
         </Link>
+
+        <div>
+          <Link href="/demo" style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 6,
+            marginTop: 10,
+            padding: '10px 18px',
+            fontSize: 13,
+            fontWeight: 600,
+            color: '#8888aa',
+            background: '#111127',
+            border: '1px solid #1c1c3a',
+            borderRadius: 10,
+            textDecoration: 'none',
+            transition: 'border-color 0.2s, color 0.2s',
+          }}
+            onMouseOver={e => { (e.currentTarget as HTMLElement).style.borderColor = '#ec489960'; (e.currentTarget as HTMLElement).style.color = '#e0e0f0'; }}
+            onMouseOut={e => { (e.currentTarget as HTMLElement).style.borderColor = '#1c1c3a'; (e.currentTarget as HTMLElement).style.color = '#8888aa'; }}
+          >
+            🧪 유형별 학습 개인화 데모
+          </Link>
+        </div>
       </div>
     </div>
   );
